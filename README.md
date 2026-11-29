@@ -704,3 +704,14 @@ Memento-Skills 把能力组织成可检索、可执行、可持久化的 `skills
 Memento-Skills is licensed under the [Apache License 2.0](LICENSE). See
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for bundled and optional
 third-party components.
+
+
+## Contributing
+1. Fork the repository
+2. Create feature branch: `git checkout -b feature/xxx`
+3. Commit your changes
+4. Open a Pull Request
+## Support
+Open an issue for bug reports or feature requests.
+## License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg) © HongcaiRen
